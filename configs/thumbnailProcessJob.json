@@ -1,0 +1,111 @@
+
+{
+    "OutputGroups": [
+        {
+            "CustomName": "Shorts-Thumbs",
+            "Name": "File Group",
+            "Outputs": [
+                {
+                    "ContainerSettings": {
+                        "Container": "RAW"
+                    },
+                    "VideoDescription": {
+                        "Width": 720,
+                        "Height": 1280,
+                        "VideoPreprocessors": {
+                            "ColorCorrector": {
+                                "Brightness": 50,
+                                "ColorSpaceConversion": "FORCE_709",
+                                "SampleRangeConversion": "NONE",
+                                "Contrast": 60,
+                                "Hue": 0,
+                                "Saturation": 70
+                            },
+                            "Deinterlacer": {
+                                "Algorithm": "INTERPOLATE",
+                                "Mode": "DEINTERLACE",
+                                "Control": "NORMAL"
+                            },
+                            "NoiseReducer": {
+                                "Filter": "BILATERAL",
+                                "FilterSettings": {
+                                    "Strength": 3
+                                }
+                            }
+                        },
+                        "CodecSettings": {
+                            "Codec": "FRAME_CAPTURE",
+                            "FrameCaptureSettings": {
+                                "FramerateNumerator": 1,
+                                "FramerateDenominator": 12,
+                                "MaxCaptures": 20,
+                                "Quality": 100
+                            }
+                        }
+                    },
+                    "Extension": "jpeg",
+                    "NameModifier": "_thumbs"
+                }
+            ],
+            "OutputGroupSettings": {
+                "Type": "FILE_GROUP_SETTINGS",
+                "FileGroupSettings": {}
+            }
+        },
+        {
+            "CustomName": "Shorts-MP3",
+            "Name": "File Group",
+            "Outputs": [
+                {
+                    "ContainerSettings": {
+                        "Container": "MP4",
+                        "Mp4Settings": {
+                            "MoovPlacement": "PROGRESSIVE_DOWNLOAD"
+                        }
+                    },
+                    "AudioDescriptions": [
+                        {
+                            "AudioSourceName": "Audio Selector 1",
+                            "CodecSettings": {
+                                "Codec": "AAC",
+                                "AacSettings": {
+                                    "Bitrate": 96000,
+                                    "CodingMode": "CODING_MODE_2_0",
+                                    "SampleRate": 48000
+                                }
+                            }
+                        }
+                    ],
+                    "Extension": "mp3",
+                    "NameModifier": "_audio"
+                }
+            ],
+            "OutputGroupSettings": {
+                "Type": "FILE_GROUP_SETTINGS",
+                "FileGroupSettings": {}
+            }
+        }
+    ],
+    "AdAvailOffset": 0,
+    "Inputs": [
+        {
+            "AudioSelectors": {
+                "Audio Selector 1": {
+                    "Offset": 0,
+                    "DefaultSelection": "DEFAULT",
+                    "ProgramSelection": 1
+                }
+            },
+            "VideoSelector": {
+                "ColorSpace": "FOLLOW",
+                "Rotate": "AUTO"
+            },
+            "FilterEnable": "AUTO",
+            "PsiControl": "USE_PSI",
+            "FilterStrength": 0,
+            "DeblockFilter": "ENABLED",
+            "DenoiseFilter": "ENABLED",
+            "TimecodeSource": "ZEROBASED"
+        }
+    ]
+}

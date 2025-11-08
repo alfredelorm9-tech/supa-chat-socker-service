@@ -1,0 +1,71 @@
+version: 0.2
+
+env:
+  variables:
+    IMAGE_NAME: "chat-socket-service"
+    AWS_REGIONS: "ap-south-1,af-south-1"
+    NODE_ENV: "production"
+
+phases:
+  pre_build:
+    commands:
+      - echo Installing dependencies...
+      - npm install
+
+      # Docker Hub login to avoid rate limit
+      - echo Logging into Docker Hub...
+      - echo "$DOCKER_PASSWORD" | docker login -u "$DOCKER_USERNAME" --password-stdin
+
+      - echo Logging in to Amazon ECR...
+      - aws --version
+      - COMMIT_HASH=$(echo $CODEBUILD_RESOLVED_SOURCE_VERSION | cut -c 1-7)
+      - IMAGE_TAG=build-$(echo $CODEBUILD_BUILD_ID | awk -F":" '{print $2}')
+      - echo Getting ECR login credentials for all regions...
+
+      # Authenticate to all specified AWS ECR regions
+      - |
+        for region in $(echo $AWS_REGIONS | tr "," "\n"); do
+          REPOSITORY_URI=$(aws ecr describe-repositories --repository-names $IMAGE_NAME --region $region --query "repositories[0].repositoryUri" --output text 2>/dev/null || echo "NOT_FOUND")
+          if [ "$REPOSITORY_URI" == "NOT_FOUND" ]; then
+            echo "Repository $IMAGE_NAME does not exist in $region. Creating..."
+            aws ecr create-repository --repository-name $IMAGE_NAME --region $region
+            REPOSITORY_URI=$(aws ecr describe-repositories --repository-names $IMAGE_NAME --region $region --query "repositories[0].repositoryUri" --output text)
+          fi
+          echo "Logging into ECR in $region..."
+          aws ecr get-login-password --region $region | docker login --username AWS --password-stdin $REPOSITORY_URI
+          echo "ECR URI in $region: $REPOSITORY_URI"
+          echo "$region:$REPOSITORY_URI" >> ecr_repos.txt
+        done
+
+  build:
+    commands:
+      - echo Build started on `date`
+      - echo Building the Docker image...
+      - docker build -t $IMAGE_NAME:latest .
+
+  post_build:
+    commands:
+      - echo Build completed on `date`
+      - echo Pushing the Docker images to multiple ECR regions...
+
+      # Push Docker image to each ECR region
+      - |
+        while read -r line; do
+          region=$(echo $line | cut -d':' -f1)
+          REPOSITORY_URI=$(echo $line | cut -d':' -f2)
+          echo "Tagging and pushing image to $region..."
+          docker tag $IMAGE_NAME:latest $REPOSITORY_URI:latest
+          docker tag $IMAGE_NAME:latest $REPOSITORY_URI:$IMAGE_TAG
+          docker push $REPOSITORY_URI:latest
+          docker push $REPOSITORY_URI:$IMAGE_TAG
+        done < ecr_repos.txt
+
+      # Write image definitions file for ECS deployment
+      - echo Writing image definitions file...
+      - printf '[{"name":"%s","imageUri":"%s"}]' $IMAGE_NAME $REPOSITORY_URI:$IMAGE_TAG > imagedefinitions.json
+      - cat imagedefinitions.json
+
+artifacts:
+  files:
+    - imagedefinitions.json
+    - package.json

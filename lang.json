@@ -1,0 +1,2267 @@
+{
+  "ALREADY_EXISTS": {
+    "en": "User already exists either with email or mobile.",
+    "ar": ""
+  },
+  "ADMIN_SUB_ADMIN_ALREADY_EXISTS": {
+    "en": "Admin already exists either with email or mobile.",
+    "ar": ""
+  },
+  "OTP_SENT": {
+    "en": "OTP sent successfully to your mobile number.",
+    "ar": ""
+  },
+  "ERROR_OCCUR": {
+    "en": "Something went wrong.",
+    "ar": ""
+  },
+  "GET_LIST": {
+    "en": "List fetched successfully.",
+    "ar": ""
+  },
+  "COIN_PURCHASE_NOT_FOUND": {
+    "en": "No coin purchase list found.",
+    "ar": ""
+  },
+  "INVALID_MOBILE_OTP": {
+    "en": "Invalid mobile OTP.",
+    "ar": ""
+  },
+  "INVALID_STATUS": {
+    "en": "Invalid status.",
+    "ar": ""
+  },
+  "NAME_EMPTY": {
+    "en": "Please enter name.",
+    "al": ""
+  },
+  "INVALID_EMAIL_OTP": {
+    "en": "Invalid email OTP.",
+    "ar": ""
+  },
+  "EMAIL_EXIST": {
+    "en": "This email id is already registered.",
+    "ar": ""
+  },
+  "NO_USER_EXIST": {
+    "en": "User is not registered.",
+    "ar": ""
+  },
+  "MOBILE_EXIST": {
+    "en": "This mobile number is already registered.",
+    "ar": ""
+  },
+  "SIGNUP_MOBILE_VERIFY": {
+    "en": "User registered successfully.",
+    "ar": ""
+  },
+  "ACCOUNT_LOGIN": {
+    "en": "Account login successfully",
+    "ar": ""
+  },
+  "INVALID_LOGIN": {
+    "en": "Invalid email or pass code.",
+    "ar": ""
+  },
+  "PASSWORD_EMPTY": {
+    "en": "Please enter your pass code.",
+    "ar": ""
+  },
+  "PASS_CODE_EMPTY": {
+    "en": "Please enter your pass code.",
+    "ar": ""
+  },
+  "ACCOUNT_DEACTIVE": {
+    "en": "Account is deactivated. Please contact to administrator.",
+    "ar": ""
+  },
+  "INVALID_LOGIN_MOBILE": {
+    "en": "Invalid mobile number or password.",
+    "ar": ""
+  },
+  "PASSWORD_CHANGED": {
+    "en": "Password changed successfully.",
+    "ar": ""
+  },
+  "OLD_PASSWORD_REQUIRED": {
+    "en": "Old password is required",
+    "ar": ""
+  },
+  "NEW_PASSWORD_REQUIRED": {
+    "en": "New password is required",
+    "ar": ""
+  },
+  "INVALID_OLD_PASSWORD": {
+    "en": "You have entered an incorrect old password.",
+    "ar": ""
+  },
+  "OTP_SUCCESSFULLY_SEND": {
+    "en": "OTP successfully send.",
+    "ar": ""
+  },
+  "OTP_INCORRECT": {
+    "en": "You have entered an incorrect OTP.",
+    "ar": ""
+  },
+  "OTP_VERIFIED": {
+    "en": "OTP verified successfully.",
+    "ar": ""
+  },
+  "OTP_NOT_VERIFIED": {
+    "en": "Invalid OTP, Please try again.",
+    "ar": ""
+  },
+  "OTP_SENT_AGAIN": {
+    "en": "OTP sent successfully to your mobile again.",
+    "ar": ""
+  },
+  "USER_UPDATE_SUCCESS": {
+    "en": "User details updated successfully.",
+    "ar": ""
+  },
+  "USER_TYPE_REQUIRED": {
+    "en": "User type is required.",
+    "ar": ""
+  },
+  "REGISTRATION_TYPE_REQUIRED": {
+    "en": "Registration type is required.",
+    "ar": ""
+  },
+  "PROFILE_DETAILS": {
+    "en": "Profile details fetched successfully.",
+    "ar": ""
+  },
+  "NOT_AUTHORIZED": {
+    "en": "You are not authorized to access this app",
+    "ar": ""
+  },
+  "ADMIN_NOT_FOUND": {
+    "en": "Please enter the correct email address.",
+    "ar": ""
+  },
+  "DETAILS_FETCHED": {
+    "en": "Details fetched successfully.",
+    "ar": ""
+  },
+  "NOT_FOUND": {
+    "en": "Not found",
+    "ar": ""
+  },
+  "SUBSCRIPTION_UPDATE_SUCCESFULLY": {
+    "en": "Subscription plan updated successfully.",
+    "ar": ""
+  },
+  "SUBSCRIPTION_AMOUNT_LESS_THAN_EXIST_SUBSCRIPTION": {
+    "en": "Subscription plan amount is less then the existing plan. ",
+    "ar": ""
+  },
+  "SUBSCRIPTION_ALREADY_EXISTS": {
+    "en": "Subscription with this name already exist.",
+    "ar": ""
+  },
+  "SUBSCRIPTION_ADDED": {
+    "en": "Subscription plan added successfully.",
+    "ar": ""
+  },
+  "SUBSCRIPTION_NOT_EXISTS": {
+    "en": "Subscription plan not exist.",
+    "ar": ""
+  },
+  "CATEGORY_ALREADY_EXIST": {
+    "en": "This category already exists.",
+    "ar": ""
+  },
+  "CATEGORY_ADDED": {
+    "en": "Category added successfully.",
+    "ar": ""
+  },
+  "CATEGORY_DELETED": {
+    "en": "Category deleted successfully.",
+    "ar": ""
+  },
+  "GIFT_ADDED": {
+    "en": "Gift added successfully.",
+    "ar": ""
+  },
+  "COINS_ERROR": {
+    "en": "Coins must be greater than 0.",
+    "ar": ""
+  },
+  "GIFT_ALREADY_EXIST": {
+    "en": "Gift card already exists.",
+    "ar": ""
+  },
+  "GIFT_UPDATED": {
+    "en": "Gift card updated successfully.",
+    "ar": ""
+  },
+  "GIFT_STATUS_UPDATED": {
+    "en": "Gift status updated successfully.",
+    "ar": ""
+  },
+  "PAYMENT_SUCCESSFUL": {
+    "en": "Payment processed successfully.",
+    "ar": ""
+  },
+  "PAYMENT_FAILED": {
+    "en": "Payment failed.",
+    "ar": ""
+  },
+  "NULL_AMOUNT": {
+    "en": "Please specify the transaction amount.",
+    "ar": ""
+  },
+  "ZERO_AMOUNT": {
+    "en": "Amount should be greater then zero.",
+    "ar": ""
+  },
+  "COINS_NOT_ADDED": {
+    "en": "You can't add coins if gift card are not paid.",
+    "ar": ""
+  },
+  "REFERRAL_CODE_ALREADY_USED": {
+    "en": "Referral code already used.",
+    "ar": ""
+  },
+  "CANT_USE_YOUR_CODE": {
+    "en": "You cannot use your code in referral.",
+    "ar": ""
+  },
+  "REFER_CODE_ADDED_SUCCESSFULLY": {
+    "en": "Referral code added successfully.",
+    "ar": ""
+  },
+  "CATEGORY_UPDATED": {
+    "en": "Category updated successfully.",
+    "ar": ""
+  },
+  "EMAIL_TEMPLATE_ADDED": {
+    "en": "Email template added successfully.",
+    "ar": ""
+  },
+  "USER_PURCHASED_COINS": {
+    "en": "Purchased coins successfully.",
+    "ar": ""
+  },
+  "PACKAGE_NOT_FOUND": {
+    "en": "No package found.",
+    "ar": ""
+  },
+  "MOBILE_NOT_VERIFIED": {
+    "en": "Your mobile is not verified. Please verify your mobile to login.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "EMAIL_TEMPLATE_UPDATED": {
+    "en": "Email template updated successfully.",
+    "ar": ""
+  },
+  "EMAIL_TEMPLATE_ALREADY_EXIST": {
+    "en": "This email template already exists.",
+    "ar": ""
+  },
+  "EMAIL_TEMPLATE_STATUS_UPDATED": {
+    "en": "Email template status updated successfully.",
+    "ar": ""
+  },
+  "CATEGORY_STATUS_UPDATED": {
+    "en": "Category status updated successfully.",
+    "ar": ""
+  },
+  "VERIFICATION_DOCTYPE_EMPTY": {
+    "en": "Verification doctype is empty",
+    "ar": ""
+  },
+  "ARTIST_VERIFIED": {
+    "en": "Artist verified successfully",
+    "ar": ""
+  },
+  "ARTWORK_UPLOADED": {
+    "en": "Artwork uploaded successfully",
+    "ar": ""
+  },
+  "REPLIED_SUCCESSFULLY": {
+    "en": "Replied successfully",
+    "ar": ""
+  },
+  "AUTO_REPLIED_SUCCESSFULLY": {
+    "en": "Auto replied successfully",
+    "ar": ""
+  },
+  "REMOVE_REFERRAL_CODE": {
+    "en": "You have already done first payment so please remove referral code.",
+    "ar": ""
+  },
+  "CANT_ADD_MORE_THAN_ONCE": {
+    "en": "Cannot add referral code more than once.",
+    "ar": ""
+  },
+  "REPLY_EMPTY": {
+    "en": "Please enter reply.",
+    "ar": ""
+  },
+  "ALREADY_REPLIED": {
+    "en": "Already replied.",
+    "ar": ""
+  },
+  "NEWS_ADDED_SUCCESS": {
+    "en": "News added successfully.",
+    "ar": ""
+  },
+  "ARTIST_NOT_VERIFIED": {
+    "en": "Artist is not verified.",
+    "ar": ""
+  },
+  "USERNAME_ALREADY_REGISTERED": {
+    "en": "This username is already exist.",
+    "ar": ""
+  },
+  "EMAIL_ALREADY_REGISTERED": {
+    "en": "This email is already exist.",
+    "ar": ""
+  },
+  "SUB_ADMIN_ADD_SUCCESS": {
+    "en": "Sub Admin added successfully.",
+    "ar": ""
+  },
+  "ARTIST_ALREADY_VERIFIED": {
+    "en": "Artist is already verified.",
+    "ar": ""
+  },
+  "NO_ARTWORK_FOUND ": {
+    "en": "No artwork found.",
+    "ar": ""
+  },
+  "SETTINGS_UPDATED_SUCCESSFULLY": {
+    "en": "Settings updated successfully",
+    "ar": ""
+  },
+  "FORM_SUBMITTED_SUCCESSFULLY": {
+    "en": "Feedback form submitted successfully",
+    "ar": ""
+  },
+  "NO_USER_FOUND": {
+    "en": "No user found",
+    "ar": ""
+  },
+  "ARTIST_UNFOLLOW_SUCCESS": {
+    "en": "Artist disliked successfully. ",
+    "ar": ""
+  },
+  "ARTIST_FOLLOW_SUCCESS": {
+    "en": "Artist liked successfully. ",
+    "ar": ""
+  },
+  "ARTWORK_UNFOLLOW_SUCCESS": {
+    "en": "Artwork disliked successfully. ",
+    "ar": ""
+  },
+  "ARTWORK_FOLLOW_SUCCESS": {
+    "en": "Artwork liked successfully. ",
+    "ar": ""
+  },
+  "ARTWORK_DETAILS_UPLOADED": {
+    "en": "Artwork file details uploaded successfully. ",
+    "ar": ""
+  },
+  "NICKNAME_EXIST": {
+    "en": "This nickname is already exists. ",
+    "ar": ""
+  },
+  "USER_ALREADY_REGISTERED": {
+    "en": "User already registered.",
+    "ar": ""
+  },
+  "NICKNAME_AVAILABLE": {
+    "en": "This nickname is available. ",
+    "ar": ""
+  },
+  "NICKNAME_EMPTY": {
+    "en": "Please enter nick name. ",
+    "ar": ""
+  },
+  "ADMIN_UPDATE_SUCCESS": {
+    "en": "Admin details updated successfully. ",
+    "ar": ""
+  },
+  "SUB_ADMIN_UPDATE_SUCCESS": {
+    "en": "Sub Admin details updated successfully. ",
+    "ar": ""
+  },
+  "UPDATE_SUCCESS": {
+    "en": "Static content details updated successfully. ",
+    "ar": ""
+  },
+  "STATIC_ADDED_SUCCESS": {
+    "en": "Static content added successfully. ",
+    "ar": ""
+  },
+  "STATIC_STATUS_UPDATE": {
+    "en": "Static content status updated successfully. ",
+    "ar": ""
+  },
+  "STATIC_CONTENT_NOT_FOUND": {
+    "en": "Static content not found. ",
+    "ar": ""
+  },
+  "STATUS_INAVLID": {
+    "en": "Invalid status. ",
+    "ar": ""
+  },
+  "PASSWORD_SAME_ERORR": {
+    "en": "Old and new password can't be same.",
+    "ar": ""
+  },
+  "SUBADMIN_STATUS_UPDATE": {
+    "en": "Subadmin status updated successfully. ",
+    "ar": ""
+  },
+  "SUB_ADMIN_NOT_FOUND": {
+    "en": "Sub Admin not found. ",
+    "ar": ""
+  },
+  "NOTIFICATION_CREATED": {
+    "en": "Notification send successfully.",
+    "ar": ""
+  },
+  "EMAIL_SENT": {
+    "en": "Reset password link has been sent to your email successfully.",
+    "ar": ""
+  },
+  "VALID_EMAIL_ADDRESS": {
+    "en": "Please provide valid email address.",
+    "ar": ""
+  },
+  "ADMIN_INVALID_LOGIN": {
+    "en": "Invalid email ID or password.",
+    "al": ""
+  },
+  "SUBADMIN_DELETE": {
+    "en": "Subadmin deleted successfully.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "USER_VERIFIED": {
+    "en": "User verified status updated successfully.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "INTEREST_ALREADY_EXIST": {
+    "en": "Interest already exist.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "INTEREST_ADDED": {
+    "en": "Interest added successfully.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "INTEREST_UPDATED": {
+    "en": "Interest updated successfully.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "INTEREST_STATUS_UPDATE": {
+    "en": "Interest status updated successfully.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "COIN_PACK_ALREADY_ADDED": {
+    "en": "Coin pack already exist.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "COIN_PACK_ADD_SUCCESS": {
+    "en": "Coin pack added successfully.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "COIN_PACK_UPDATE_SUCCESS": {
+    "en": "Coin pack updated successfully.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "COIN_PACK_STATUS_UPDATE": {
+    "en": "Coin pack status updated successfully.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "COUNTRY_ALREADY_EXIST": {
+    "en": "Country already exist.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "COUNTRY_ADDED": {
+    "en": "Country added successfully.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "COUNTRY_STATUS_UPDATED": {
+    "en": "Country status updated successfully.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "COUNTRY_UPDATED": {
+    "en": "Country updated successfully.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "NOTIFICATION_TOGGLE_UPDATED": {
+    "en": "Notification toggle updated successfully.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "POST_STATUS_UPDATE": {
+    "en": "Post status updated successfully.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "DAILY_REWARD_ADDED": {
+    "en": "Daily reward added successfully.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "DAILY_REWARD_STATUS_UPDATED": {
+    "en": "Daily reward status updated successfully.",
+    "ar": ""
+  },
+  "DAILY_REWARD_UPDATED": {
+    "en": "Daily reward updated successfully.",
+    "ar": ""
+  },
+  "DAILY_REWARD_SENT": {
+    "en": "Daily reward sent successfully.",
+    "ar": ""
+  },
+  "DAILY_REWARD_ALREADY_CLAIMED": {
+    "en": "Reward already claimed today.",
+    "ar": ""
+  },
+  "DAILY_REWARD_CLAIMED": {
+    "en": "Reward claimed successfully.",
+    "ar": ""
+  },
+  "ALREADY_CLAIMED": {
+    "en": "You have already claimed today's reward.",
+    "ar": ""
+  },
+  "USER_BLOCKED": {
+    "en": "User blocked successfully.",
+    "ar": ""
+  },
+  "USER_UNBLOCKED": {
+    "en": "User unblocked successfully.",
+    "ar": ""
+  },
+  "NOTIFICATION_UPDATED": {
+    "en": "Notification toggle updated successfully.",
+    "ar": ""
+  },
+  "FAQ_EXIST": {
+    "en": "Faq with same title already exists.",
+    "ar": "يوجد قائمة أسئلة شائعة بهذا الاسم مسبقاً."
+  },
+  "FAQ_CREATED": {
+    "en": "Faq created successfully.",
+    "ar": "تم إنشاء قسم الأسئلة الشائعة بنجاح."
+  },
+  "FAQ_UPDATED": {
+    "en": "Faq updated successfully.",
+    "ar": "تم تحديث قسم الأسئلة الشائعة بنجاح."
+  },
+  "ID_UNAVAILABLE": {
+    "en": "Requested data not found with given ID.",
+    "ar": "لم يتم العثور على البيانات المطلوبة بالهوية التي تم إدخالها."
+  },
+  "FAQ_DELETED": {
+    "en": "Faq deleted successfully.",
+    "ar": "تم حذف قسم الأسئلة الشائعة بنجاح."
+  },
+  "FAQ_STATUS_UPDATE": {
+    "en": "Faq status updated successfully.",
+    "ar": "تم تحديث حالة الأسئلة الشائعة بنجاح."
+  },
+  "SOCIAL_ID_EXIST": {
+    "en": "Social ID already exist.",
+    "ar": "تم تحديث حالة الأسئلة الشائعة بنجاح."
+  },
+  "SOCIAL_ACCOUNT_NOT_EXIST": {
+    "en": "User not found with this social ID.",
+    "ar": "تم تحديث حالة الأسئلة الشائعة بنجاح."
+  },
+  "REFRESH_TOKEN_EMPTY": {
+    "en": "Please provide refresh token.",
+    "ar": "تم تحديث حالة الأسئلة الشائعة بنجاح."
+  },
+  "INVALID_REF_TOKEN": {
+    "en": "Invalid refresh token.",
+    "al": "Kredencialet referuese te pavlefshme"
+  },
+  "TOKEN_REGENERATE": {
+    "en": "Token regenerated successfully.",
+    "al": "Kredencialet u rigjeneruan me sukses"
+  },
+  "firstName": {
+    "en": "FirstName field is required.",
+    "al": ""
+  },
+  "AMOUNT_REQUIRED": {
+    "en": "Amount is required.",
+    "al": ""
+  },
+  "FOUND_MULTIPLE_DEVICE_LOGIN_ERROR": {
+    "en": "Multiple login devices detected.",
+    "al": ""
+  },
+  "QR_CODE_STRING_REQUIRED": {
+    "en": "QR Code string is required.",
+    "al": ""
+  },
+  "SOUNDID_REQUIRED": {
+    "en": "SoundId is a required field.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "SOUND_EXIST": {
+    "en": "Sound with same name already exist.",
+    "ar": "تم تحديث المباراة بنجاح."
+  },
+  "SOUND_NOT_FOUND": {
+    "en": "Sound not found.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "SOUND_CREATED": {
+    "en": "Sound created successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "SOUND_UPDATED": {
+    "en": "Sound updated successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "SOUND_DELETED": {
+    "en": "Sound deleted successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "SOUND_STATUS_UPDATE": {
+    "en": "Sound status updated successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "SOUND_ADD_FAVOURITE": {
+    "en": "Sound marked as favourite",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "SOUND_FAVOURITE_REMOVED": {
+    "en": "Successfully removed sound from favourite",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "EMAIL_TEMPLATE_STATUS_UPDATE": {
+    "en": "Email Template status updated successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "STICKER_EXIST": {
+    "en": "Sticker with same name already exist.",
+    "ar": "تم تحديث المباراة بنجاح."
+  },
+  "STICKER_NOT_FOUND": {
+    "en": "Sticker not found.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "STICKER_CREATED": {
+    "en": "Sticker created successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "STICKER_UPDATED": {
+    "en": "Sticker updated successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "STICKER_DELETED": {
+    "en": "Sticker deleted successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "STICKER_STATUS_UPDATE": {
+    "en": "Sticker status updated successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "USER_NOT_REGISTERED": {
+    "en": "This account is not registered with us, please Sign-up",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "USER_NOT_FOUND": {
+    "en": "User not found",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "USER_INACTIVE": {
+    "en": "User is inactive by Admin please contact to admin.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "ACCOUNT_INACTIVE": {
+    "en": "Your account is inactive please contact to admin.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "USERID_REQUIRED": {
+    "en": "userID is a required field.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "DOB_REQUIRED": {
+    "en": "DOB field is a required field.",
+    "ar": ""
+  },
+  "NATIONALITY_REQUIRED": {
+    "en": "Nationality field is a required field.",
+    "ar": ""
+  },
+  "ARRIVAL_DATE_REQUIRED": {
+    "en": "Arrival Date field is a required field.",
+    "ar": ""
+  },
+  "DEPARTURE_DATE_REQUIRED": {
+    "en": "Departure Date field is a required field.",
+    "ar": ""
+  },
+  "USER_ACCOUNT_PRIVATE": {
+    "en": "This user is in private mode.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "USER_NOT_FOUND_OR_INACTIVE": {
+    "en": "User not found or blocked by admin.",
+    "ar": "تم تحديث المباراة بنجاح."
+  },
+  "USER_INVALID_LOGIN": {
+    "en": "Invalid username or password.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "YOU_BLOCK_USER": {
+    "en": "You have blocked this user.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "THIS_USER_BLOCK_YOU": {
+    "en": "This user has blocked you.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "LOGOUT": {
+    "en": "User logged out successfully.",
+    "ar": "لا يمكن أن يكون النوع فارغًا ، سواء أكان تاجرًا أم وكيلً."
+  },
+  "UNAUTHENTICATED": {
+    "en": "Admin have deactivated or deleted your account.",
+    "ar": "لا يمكن أن يكون النوع فارغًا ، سواء أكان تاجرًا أم وكيلً."
+  },
+  "USERNAME_EMPTY": {
+    "en": "Please enter a username.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "USER_DELETE": {
+    "en": "User deleted successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "USER_DELETE_ACCESS": {
+    "en": "It looks like your account is no longer available or has been deleted.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "USERNAME_SPACE_NOT_ALLOWED": {
+    "en": "Spaces are not allowed in username",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "USER_MONETIZATION_STATUS_UPDATE": {
+    "en": "User monetization status updated successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "USER_STATUS_UPDATE": {
+    "en": "User status updated successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "USER_ALREADY_REPORTED": {
+    "en": "You have already reported this user.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "USER_REPORT_SUCCESS": {
+    "en": "We will review the profile and take necessary action.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "MENTIONED_USER_NOT_FOUND": {
+    "en": "mentioned user not found",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "USER_BLOCKED": {
+    "en": "User blocked successfully",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "USER_UNBLOCKED": {
+    "en": "User unblocked successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "PRIVACY_SETTING_UPDATE": {
+    "en": "Privacy settings updated successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "ALREADY_FOLLOWING_USER": {
+    "en": "You are already following or requested this user",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "SUCCESS_FOLLOWING_USER": {
+    "en": "Followed successfully",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "SUCCESS_FOLLOW_REQUEST_USER": {
+    "en": "Requested to Follow successfully",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "NOT_FOLLOWING_USER": {
+    "en": "You are not following or requested this user",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "SUCCESS_UNFOLLOWED_USER": {
+    "en": "UnFollowed successfully",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "FOLLOW_REQUEST_NOT_FOUND": {
+    "en": "No Follow Request Found",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "FOLLOW_REQUEST_ACCEPTED": {
+    "en": "Follow Request Accepted Successfully",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "FOLLOW_REQUEST_REJECTED": {
+    "en": "Follow Request Rejected Successfully",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "CANNOT_ACCESS_OTHER_USER_FOLLOW_REQUEST": {
+    "en": "You cannot access other users follow requests",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "VIDEO_EXIST": {
+    "en": "Video with same name already exist.",
+    "ar": "تم تحديث المباراة بنجاح."
+  },
+  "VIDEO_NOT_FOUND": {
+    "en": "Video not found.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "VIDEO_USER_NOT_FOUND": {
+    "en": "Video user not found.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "VIDEO_CREATED": {
+    "en": "Post created successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "VIDEO_UPDATED": {
+    "en": "Video updated successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "VIDEO_DELETED": {
+    "en": "Video deleted successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "VIDEO_STATUS_UPDATE": {
+    "en": "Video status updated successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "VIDEOID_REQUIRED": {
+    "en": "videoId is a required field.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "VIDEO_LIKED": {
+    "en": "Succssfully liked Video.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "VIDEO_LIKE_REMOVED": {
+    "en": "Successfully removed video like.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "VIDEO_ALREADY_REPORTED": {
+    "en": "You have already reported this video.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "POST_ALREADY_REPORTED": {
+    "en": "You have already reported this post.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "VIDEO_REPORT_SUCCESS": {
+    "en": "Thank you for the report. we will review it and get back to you.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "VIDEO_ADD_FAVOURITE": {
+    "en": "Video marked as favourite.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "VIDEO_FAVOURITE_REMOVED": {
+    "en": "Successfully removed video from favourite",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "VIDEO_ADD_NI": {
+    "en": "Thank you for the report. we will review it and get back to you. we will try making out these kings of videos from your personalized feed",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "VIDEO_NI_REMOVED": {
+    "en": "Successfully removed from not interested list",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "COMMENT_EXIST": {
+    "en": "Comment with same name already exist.",
+    "ar": "تم تحديث المباراة بنجاح."
+  },
+  "COMMENT_NOT_FOUND": {
+    "en": "Comment not found.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "COMMENT_CREATED": {
+    "en": "Comment added successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "COMMENT_UPDATED": {
+    "en": "Comment updated successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "COMMENT_DELETED": {
+    "en": "Comment deleted successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "COMMENT_STATUS_UPDATE": {
+    "en": "Comment status updated successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "VIDEO_COMMENT_NOT_ALLOWED": {
+    "en": "Comments are not allowed on this video",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "VIDEO_OWNER_DISABLED_COMMENT": {
+    "en": "video owner disabled to comment",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "COMMENT_LIKED": {
+    "en": "Succssfully liked comment",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "COMMENT_LIKE_REMOVED": {
+    "en": "Successfully removed comment like",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "COMMENT_ALREADY_REPORTED": {
+    "en": "You have already reported this comment",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "COMMENT_REPORT_SUCCESS": {
+    "en": "We will review the comment and take necessary action.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "AD_EXIST": {
+    "en": "Ad with same name already exist.",
+    "ar": "تم تحديث المباراة بنجاح."
+  },
+  "AD_NOT_FOUND": {
+    "en": "Ad not found.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "AD_CREATED": {
+    "en": "Ad created successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "AD_UPDATED": {
+    "en": "Ad updated successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "AD_DELETED": {
+    "en": "Ad deleted successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "AD_STATUS_UPDATE": {
+    "en": "Ad status updated successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "REASON_CATEGORY_NOT_FOUND": {
+    "en": "Reason Category not found",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "HASHTAG_NOT_FOUND": {
+    "en": "Hashtag not found.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "HASHTAG_ADD_FAVOURITE": {
+    "en": "Hashtag marked as favourite",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "HASHTAG_FAVOURITE_REMOVED": {
+    "en": "Successfully removed hashtag from favourite",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "FAV_ADDED": {
+    "en": "Added in favourite list successfully",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "FAV_REMOVED": {
+    "en": "Removed from favourite list successfully",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "FEEDBACK_SENT": {
+    "en": "Feedback sent successfully",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "VIEW_COUNT_ADDED": {
+    "en": "View count increased successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "WIDGETID_REQUIRED": {
+    "en": "WidgetId is a required field.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "WIDGET_EXIST": {
+    "en": "Widget with same position already exist.",
+    "ar": "تم تحديث المباراة بنجاح."
+  },
+  "WIDGET_NOT_FOUND": {
+    "en": "Widget not found.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "WIDGET_CREATED": {
+    "en": "Widget created successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "WIDGET_UPDATED": {
+    "en": "Widget updated successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "WIDGET_DELETED": {
+    "en": "Widget deleted successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "WIDGET_STATUS_UPDATE": {
+    "en": "Widget status updated successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "WIDGET_ADD_FAVOURITE": {
+    "en": "Widget marked as favourite",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "WIDGET_FAVOURITE_REMOVED": {
+    "en": "Successfully removed widget from favourite",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "EFFECTID_REQUIRED": {
+    "en": "EffectId is a required field.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "EFFECT_EXIST": {
+    "en": "Effect with same displayName already exist.",
+    "ar": "تم تحديث المباراة بنجاح."
+  },
+  "EFFECT_NOT_FOUND": {
+    "en": "Effect not found.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "EFFECT_CREATED": {
+    "en": "Effect created successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "EFFECT_UPDATED": {
+    "en": "Effect updated successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "EFFECT_DELETED": {
+    "en": "Effect deleted successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "EFFECT_STATUS_UPDATE": {
+    "en": "Effect status updated successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "EFFECT_ADD_FAVOURITE": {
+    "en": "Effect marked as favourite",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "EFFECT_FAVOURITE_REMOVED": {
+    "en": "Successfully removed widget from favourite",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "ADD_USER_MONETIZATION": {
+    "en": "Add monetization request to admin.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "ALREADY_ADD_USER_MONETIZATION": {
+    "en": "Already requested monetization request to admin.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "USER_MONETIZATION_STATUS_CHANGE": {
+    "en": "Monetization request status change successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "CHAT_DELETED": {
+    "en": "Chat deleted.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "INVALID_TYPE": {
+    "en": "Invalid type.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "ADMIN_EMAIL_NOT_FOUND": {
+    "en": "Admin not found with given email.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "POST_SAVED": {
+    "en": "Post saved successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "POST_UNSAVED": {
+    "en": "Post remove from saved successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "POST_ALREADY_SAVED": {
+    "en": "Post already saved.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "APPLAUD_SUCCESS": {
+    "en": "Applaud successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "APPLAUD_DELETED": {
+    "en": "Unapplaud successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "PLEASE_SELECT_ONE_IMAGE": {
+    "en": "Please select atleast one image to add story.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "STORY_ADDED": {
+    "en": "Story added successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "NO_STORY_EXIST": {
+    "en": "You havent added any story in last 24 hours.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "STORY_VIEW": {
+    "en": "Story view successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "USER_DELETED": {
+    "en": "User Deleted successfully.",
+    "ar": ""
+  },
+  "BLOCKED_PROFILE": {
+    "en": "You can not access this profile as you have blocked this user's account.",
+    "ar": ""
+  },
+  "ALREADY_SUPER_LIKED": {
+    "en": "You have already superlike this user.",
+    "ar": ""
+  },
+  "EMPTY_USER_ID": {
+    "en": "Please enter user ID.",
+    "ar": ""
+  },
+  "SUPER_LIKE_SUCCESS": {
+    "en": "User super like successfully.",
+    "ar": ""
+  },
+  "PURCHASE_COIN_PACK_SUPER_LIKE": {
+    "en": "You don't have enough coins for superlike this user. Please puchase coin pack first.",
+    "ar": ""
+  },
+  "CHAT_TOKEN_CREATED": {
+    "en": "Chat token created successfully.",
+    "ar": ""
+  },
+  "STAGE_CREATED": {
+    "en": "Stage created successfully.",
+    "ar": ""
+  },
+  "LIVE_LEAVE": {
+    "en": "Live leave successfully.",
+    "ar": ""
+  },
+  "LIVE_ENDED": {
+    "en": "Live ended successfully.",
+    "ar": ""
+  },
+  "VIDEO_TOKEN": {
+    "en": "Video call token generated successfully.",
+    "ar": ""
+  },
+  "VIDEO_CALL_DECLINED": {
+    "en": "Video call declined successfully.",
+    "ar": ""
+  },
+  "FILTER_CREATED": {
+    "en": "Filter created successfully.",
+    "ar": "تم إنشاء الفلتر بنجاح."
+  },
+  "FILTER_UPDATED": {
+    "en": "Filter updated successfully.",
+    "ar": "تم تحديث الفلتر بنجاح."
+  },
+  "FILTER_EXIST": {
+    "en": "Filter with same display name already exist.",
+    "ar": "التصفية بنفس اسم العرض موجودة بالفعل."
+  },
+  "FILTER_NOT_FOUND": {
+    "en": "Filter not found.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "FILTER_DELETED": {
+    "en": "Filter deleted successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "FILTER_STATUS_UPDATE": {
+    "en": "Filter status updated successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "MOBILE_OTP_EXPIRED": {
+    "en": "Your mobile otp is expired.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "VERIFICATION_REQUESTED": {
+    "en": "You have successfully requested for KYC Verification process.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "ALREADY_REQUESTED_VERIFICATION": {
+    "en": "You have already requested for KYC Verification process.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "ALREADY_VERIFIED": {
+    "en": "You are already verified.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "SEQUENCE_EXIST": {
+    "en": "Daily reward already exist for this day sequence.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "GIFT_SENT": {
+    "en": "Gift sent successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "INSUFFICIENT_BALANCE": {
+    "en": "Insufficient Balance in admin wallet.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "ALREADY_CHAT_REQUEST": {
+    "en": "Chat request already sent.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "SENT_CHAT_REQUEST": {
+    "en": "Chat request sent successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "APPROVE_CHAT_REQUEST": {
+    "en": "Request approve successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "REJECT_CHAT_REQUEST": {
+    "en": "Request reject successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "ADD_USERS": {
+    "en": "Select atleast one user.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "USER_ALREADY_ADDED": {
+    "en": "User already added in group.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "GROUP_NOT_FOUND": {
+    "en": "Group not found.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "ONLY_ADMIN_CAN_ADD": {
+    "en": "Only admin can add user.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "ONLY_ADMIN_CAN_EDIT_GROUP": {
+    "en": "Only admin can edit group.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "ONLY_ADMIN_CAN_REMOVE": {
+    "en": "Only admin can remove user.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "USER_ADDED_SUCCESSFULLY": {
+    "en": "User added successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "REGISTER_SUCCESSFULLY": {
+    "en": "Registration successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "USER_REMOVE_SUCCESSFULLY": {
+    "en": "User remove successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "USER_ALREADY_REMOVE_SUCCESSFULLY": {
+    "en": "User already remove successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "GROUP_EXIT_SUCCESSFULLY": {
+    "en": "Group exit successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "GROUP_UPDATE_SUCCESSFULLY": {
+    "en": "Group update successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "GROUP_ALREADY_EXIT_SUCCESSFULLY": {
+    "en": "Group already exit successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "ALREADY_SUBSCRIPTION": {
+    "en": "User is already subscribed.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "ALREADY_VERIFIED_ADMIN_USER": {
+    "en": "User is already verified.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "END_CHAT_CREATE": {
+    "en": "Chat create successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "EMAIL_REQUIRED": {
+    "en": "Email field required.",
+    "ar": ""
+  },
+  "PASSWORD_REQUIRED": {
+    "en": "Password field required.",
+    "ar": ""
+  },
+  "NAME_REQUIRED": {
+    "en": "Full name field  is required.",
+    "ar": ""
+  },
+  "NAME_STRING_ONLY": {
+    "en": "Full name field should be string only",
+    "ar": ""
+  },
+  "LAST_NAME_STRING_ONLY": {
+    "en": "Last name field should be string only",
+    "ar": ""
+  },
+  "LAST_NAME_REQUIRED": {
+    "en": "lastName field required.",
+    "ar": ""
+  },
+  "COUNTRY_CODE_REQUIRED": {
+    "en": "Country Code field required.",
+    "ar": ""
+  },
+  "COUNTRY_REQUIRED": {
+    "en": "Country field required.",
+    "ar": ""
+  },
+  "MOBILE_REQUIRED": {
+    "en": "Mobile number is required.",
+    "ar": ""
+  },
+  "LANGUAGE_REQUIRED": {
+    "en": "Language field required.",
+    "ar": ""
+  },
+  "USER_EMAIL_NOT_FOUND": {
+    "en": "User not found with given email.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "PASS_CODE_CREATED": {
+    "en": "Passcode created.",
+    "ar": ""
+  },
+  "UPDATE_PROFILE_PIC": {
+    "en": "Profile pic updated successfully.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "IMAGE_REQUIRED": {
+    "en": "Image is required.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "KYC_DOC_REQUIRED": {
+    "en": "To proceed KYC please upload at least one document image.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "PASS_CODE_REQUIRED": {
+    "en": "Passcode is required.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "PASS_CODE_LENGTH_MIN": {
+    "en": "Passcode length should be at least six digits.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "PASS_CODE_LENGTH_MAX": {
+    "en": "Passcode length should not exceed six digits.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "OTP_REQUIRED": {
+    "en": "Otp is required.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "STATUS_UPDATE": {
+    "en": "Status updated successfully.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "SAVE_KYC_DOC": {
+    "en": "KYC document saved successfully.",
+    "ar": "فشل حفظ مستند الهوية. يرجى المحاولة مرة أخرى لاحقًا."
+  },
+  "ADMIN_NOT_EXIST": {
+    "en": "Admin does not exist.",
+    "ar": "فشل حفظ مستند الهوية. يرجى التحقق من المعلومات التي قدمتها والمحاولة مرة أخرى."
+  },
+  "ADMIN_SETTING_ALREADY_ADDED": {
+    "en": "Admin setting already exists.",
+    "ar": "تمت إضافة إعدادات المسؤول بالفعل. يرجى التحقق من المعلومات التي قدمتها والمحاولة مرة أخرى."
+  },
+  "PROFILE_PIC_REQUIRED": {
+    "en": "Profile picture is required.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "MONEY_ADDED_SUCCESSFULLY": {
+    "en": "Amount added successfully.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "TRANSACTION_LIST": {
+    "en": "Transaction list fetched successfully.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "PROFILE_LIST": {
+    "en": "Profile fetched successfully.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "SCRATCH_EXIST": {
+    "en": "Scratch card with this code already exists.",
+    "ar": "بطاقة الخدش بهذا الرمز موجودة بالفعل."
+  },
+  "SCRATCH_CREATED": {
+    "en": "Scratch card created successfully.",
+    "ar": "تم إنشاء بطاقة الخدش بنجاح."
+  },
+  "COUPON_CODE_EMPTY": {
+    "en": "Coupon code cannot be empty.",
+    "ar": "رمز الكوبون لا يمكن أن يكون فارغًا."
+  },
+  "COUPON_CODE_SHOULD_BE_UPPERCASE": {
+    "en": "Coupon code should be in uppercase letters.",
+    "ar": "يجب أن يكون رمز الكوبون بحروف كبيرة."
+  },
+  "COUPON_AMOUNT_EMPTY": {
+    "en": "Coupon amount cannot be empty.",
+    "ar": "لا يمكن أن يكون مبلغ الكوبون فارغًا."
+  },
+  "COUPON_AMOUNT_SHOULD_BE_GREATER_THAN_0": {
+    "en": "Coupon amount should be greater than 0.",
+    "ar": "يجب أن يكون مبلغ الكوبون أكبر من 0."
+  },
+  "REWARD_AMOUNT_EMPTY": {
+    "en": "Reward amount cannot be empty.",
+    "ar": "لا يمكن أن يكون مبلغ الجائزة فارغًا."
+  },
+  "REWARD_AMOUNT_SHOULD_BE_GREATER_THAN_0_AND_LESS_THAN_COUPON_AMOUNT": {
+    "en": "Reward amount should be greater than 0 and less than the coupon amount.",
+    "ar": "يجب أن يكون مبلغ الجائزة أكبر من 0 وأقل من مبلغ الكوبون."
+  },
+  "EXPIRY_DATE_EMPTY": {
+    "en": "Expiry date cannot be empty.",
+    "ar": "لا يمكن أن يكون تاريخ الانتهاء فارغًا."
+  },
+  "EXPIRY_DATE_SHOULD_BE_GREATER_THAN_OR_EQUAL_TO_TODAY": {
+    "en": "Expiry date should be greater than or equal to today.",
+    "ar": "يجب أن يكون تاريخ الانتهاء أكبر من أو يساوي اليوم."
+  },
+  "SCRATCH_LIST": {
+    "en": "Scratch card list fetched successfully.",
+    "ar": "يجب أن يكون عدد كوبونات المستخدم أكبر من أو يساوي 1."
+  },
+  "SCRATCH_HISTORY_LIST": {
+    "en": "Scratch card history fetched successfully.",
+    "ar": "يجب أن يكون عدد كوبونات المستخدم أكبر من أو يساوي 1."
+  },
+  "LINK_INVALID": {
+    "en": "Link is not valid",
+    "ar": "يجب أن يكون عدد كوبونات المستخدم أكبر من أو يساوي 1."
+  },
+  "PASSWORD_SAME_ERROR": {
+    "en": "Old password and new password cannot be the same.",
+    "ar": "لا يمكن أن يكون كلمة المرور القديمة والجديدة متطابقتين."
+  },
+  "COUNTRY_LIST": {
+    "en": "Country list fetched successfully.",
+    "ar": "تم جلب قائمة البلدان بنجاح."
+  },
+  "CONTENT_LIST": {
+    "en": "Content fetched successfully.",
+    "ar": "تم جلب قائمة البلدان بنجاح."
+  },
+  "COUNTRY_NAME_EMPTY": {
+    "en": "Country name is required.",
+    "ar": "تم جلب قائمة البلدان بنجاح."
+  },
+  "ISO_CODE_EMPTY": {
+    "en": "ISO code is required.",
+    "ar": "تم جلب قائمة البلدان بنجاح."
+  },
+  "COUNTRY_CODE_EMPTY": {
+    "en": "Country code is required.",
+    "ar": "تم جلب قائمة البلدان بنجاح."
+  },
+  "SLUG_EMPTY": {
+    "en": "Slug is required.",
+    "ar": "تم جلب قائمة البلدان بنجاح."
+  },
+  "CONTENT_NOT_FOUND": {
+    "en": "Content not found by this slug.",
+    "ar": "تم جلب قائمة البلدان بنجاح."
+  },
+  "NOTIFICATION_STATUS_UPDATED": {
+    "en": "Notification status updated successfully.",
+    "ar": "تم جلب قائمة البلدان بنجاح."
+  },
+  "FEEDBACK_SUBMIT": {
+    "en": "Feedback submitted successfully.",
+    "ar": "تم إرسال التقييم بنجاح."
+  },
+  "USER_DELETED": {
+    "en": "User account deleted successfully.",
+    "ar": "تم إرسال التقييم بنجاح."
+  },
+  "COUPON_CODE_NOT_EXIST": {
+    "en": "Coupon code does not exist.",
+    "ar": "رمز الكوبون غير موجود."
+  },
+  "TOP_UP_ADDED": {
+    "en": "Coupon applied successfully",
+    "ar": "تمت إضافة الشحن بنجاح."
+  },
+  "COUPON_USE_LIMIT_EXIST": {
+    "en": "Coupon usage limit exceeded.",
+    "ar": "تجاوز الحد الأقصى لاستخدام الكوبون."
+  },
+  "COUPON_CODE_REQUIRED": {
+    "en": "Coupon code is required.",
+    "ar": "تجاوز الحد الأقصى لاستخدام الكوبون."
+  },
+  "COUPON_AMOUNT_SHOULD_BE_NUMERIC": {
+    "en": "Coupon amount should be a numeric value.",
+    "ar": "يجب أن يكون مبلغ الكوبون قيمة رقمية."
+  },
+  "REWARD_AMOUNT_SHOULD_BE_NUMERIC": {
+    "en": "Reward amount should be a numeric value.",
+    "ar": "يجب أن يكون مبلغ الكوبون قيمة رقمية."
+  },
+  "USER_COUPON_ALREADY_USED": {
+    "en": "User already use this coupon.",
+    "ar": "يجب أن يكون مبلغ الكوبون قيمة رقمية."
+  },
+  "TOURIST_NOT_FOUND": {
+    "en": "Tourist not found.",
+    "ar": "السائح غير موجود."
+  },
+  "PAYMENT_REQUEST_ALREADY_CREATED": {
+    "en": "Payment request already created for this amount or qr.",
+    "ar": "السائح غير موجود."
+  },
+  "PAYMENT_REQUEST_CREATED": {
+    "en": "Payment request created",
+    "ar": "السائح غير موجود."
+  },
+  "PAYMENT_PROOF_FILE_REQUIRED": {
+    "en": "Payment proof file is required.",
+    "ar": "السائح غير موجود."
+  },
+  "PAYMENT_REQUEST_ID_REQUIRED": {
+    "en": "Payment request id is required.",
+    "ar": "السائح غير موجود."
+  },
+  "ID_REQUIRED": {
+    "en": "ID is required.",
+    "ar": "السائح غير موجود."
+  },
+  "PAYMENT_REQUEST_NOT_FOUND": {
+    "en": "Payment request either not found or accepeted before.",
+    "ar": "السائح غير موجود."
+  },
+  "REQUEST_ALREADY_ACCEPTED": {
+    "en": "This request is already accepted.",
+    "ar": "السائح غير موجود."
+  },
+  "PAYMENT_REQUEST_ALREADY_COMPLETED": {
+    "en": "Payment request already completed.",
+    "ar": "السائح غير موجود."
+  },
+  "STATUS_IS_REQUIRED": {
+    "en": "Status is required.",
+    "ar": "السائح غير موجود."
+  },
+  "REQUEST_ACCEPTED": {
+    "en": "Request accepted.",
+    "ar": "السائح غير موجود."
+  },
+  "INSUFFICIENT_LOCAL_BALANCE": {
+    "en": "Insufficient Balance in thai local wallet.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "INSUFFICIENT_WALLET_BALANCE": {
+    "en": "Insufficient Balance in wallet hence your paymenet request was not initiated.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "ALREADY_ACCEPTED_PAYMENT_REQUEST": {
+    "en": "Sorry! You have already accepeted a payment request please complete that.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "MAX_NEGATIVE_ERROR_AMOUNT": {
+    "en": "Oops! It looks like you've reached the maximum negative amount limit. Please topup your wallet ASAP.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "GLOBAL_SETTING": {
+    "en": "Global setting details fetch successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "INVALID_UPC_CODE": {
+    "en": "UPC not exists.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "INVALID_REFERRAL_CODE": {
+    "en": "Referral code not exists.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "PAYMENT_REQUEST_DETAIL": {
+    "en": "Payment request detail fetched.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "AMOUNT_NOT_LESS_THAN_ZERO": {
+    "en": "Amount must be greater than 0.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "INVALID_MONGODB_ID": {
+    "en": "Given id is not valid please give valid id",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "PAYMENT_REQUEST_REJECTED": {
+    "en": "Payment request rejected.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "PAYMENT_REQUEST_NOT_EXIST": {
+    "en": "Payment request either not found or rejected before.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "PAYMENT_REQUEST_ALREADY_REJECTED": {
+    "en": "Payment request is already rejected.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "REPORT_LIST": {
+    "en": "Report list fetch successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "MIN_WITHDRAWAL_BANK_NOT_MET": {
+    "en": "Balance insufficient for minimum bank withdrawal reward.",
+    "ar": "المبلغ أقل من الحد الأدنى لكسب مكافأة."
+  },
+  "REWARD_REQUEST_CREATED": {
+    "en": "Reward request created",
+    "ar": "السائح غير موجود."
+  },
+  "REWARD_REQUEST_NOT_EXIST": {
+    "en": "Reward request either not found or rejected before.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "REWARD_REQUEST_ALREADY_REJECTED": {
+    "en": "Reward request is already rejected.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "REQUEST_REJECTED": {
+    "en": "Request rejected.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "USER_ALREADY_DELETED": {
+    "en": "User is already deleted.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "TRANSACTION_DETAILS": {
+    "en": "Transaction details fetched successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "AMOUNT_ADD_SUCCESS": {
+    "en": "Amount added successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "AMOUNT_EMPTY": {
+    "en": "Amount cannot be empty.",
+    "ar": "لا يمكن أن يكون مبلغ الكوبون فارغًا."
+  },
+  "AMOUNT_SHOULD_BE_GREATER_THAN_0": {
+    "en": "Amount should be greater than 0.",
+    "ar": "يجب أن يكون مبلغ الكوبون أكبر من 0."
+  },
+  "AMOUNT_SHOULD_BE_NUMERIC": {
+    "en": "Amount should be a numeric value.",
+    "ar": "يجب أن يكون مبلغ الكوبون قيمة رقمية."
+  },
+  "NAME_MIN_LENGTH_1": {
+    "en": "Full name should have a minimum of 1 characters.",
+    "ar": "يجب أن يحتوي الاسم الأول على حرف واحد على الأقل."
+  },
+  "NAME_MAX_LENGTH_50": {
+    "en": "Full name should have a maximum of 50 characters.",
+    "ar": "يجب أن يحتوي الاسم الأول على 50 حرفًا كحد أقصى."
+  },
+  "LAST_NAME_MIN_LENGTH_1": {
+    "en": "Last name should have a minimum of 1 characters.",
+    "ar": "يجب أن يحتوي الاسم الأخير على حرف واحد على الأقل."
+  },
+  "LAST_NAME_MAX_LENGTH_50": {
+    "en": "Last name should have a maximum of 50 characters.",
+    "ar": "يجب أن يحتوي الاسم الأخير على 50 حرفًا كحد أقصى."
+  },
+  "INVALID_DATE_FORMAT": {
+    "en": "Invalid date format for expiryDate",
+    "ar": "يجب أن يكون مبلغ الكوبون قيمة رقمية."
+  },
+  "KYC_ALREADY_VERIFIED": {
+    "en": "Your kyc is already verified.",
+    "ar": "يجب أن يكون مبلغ الكوبون قيمة رقمية."
+  },
+  "DOC_NUMBER_REQUIRED": {
+    "en": "Document number is required.",
+    "ar": "يجب أن يكون مبلغ الكوبون قيمة رقمية."
+  },
+  "DOC_TYPE": {
+    "en": "Document type is required.",
+    "ar": "يجب أن يكون مبلغ الكوبون قيمة رقمية."
+  },
+  "COUPON_CODE_DATA_NOT_EXIST": {
+    "en": "Coupon code record not exist.",
+    "ar": "يجب أن يكون مبلغ الكوبون قيمة رقمية."
+  },
+  "COUPON_CODE_IS_USED": {
+    "en": "Coupon code is used.",
+    "ar": "يجب أن يكون مبلغ الكوبون قيمة رقمية."
+  },
+  "COUPON_CODE_IS_VALID_AND_NOT_USED_YET": {
+    "en": "Please scratch card to redeem this coupan.",
+    "ar": "يجب أن يكون مبلغ الكوبون قيمة رقمية."
+  },
+  "EMAIL_EMPTY": {
+    "en": "Please enter email.",
+    "ar": "يجب أن يكون مبلغ الكوبون قيمة رقمية."
+  },
+  "NOT_SAVE_KYC_DOC": {
+    "en": "Error in KYC Upload.",
+    "ar": ""
+  },
+  "KYC_IS_ALREADY_INITIATED_AND_STATUS_IS_PENDING": {
+    "en": "You have already initiated KYC and its pending for approval",
+    "ar": ""
+  },
+  "USER_KYC_STATUS_CHANGE": {
+    "en": "Kyc status changed successfully.",
+    "ar": "يجب أن يكون مبلغ الكوبون قيمة رقمية."
+  },
+  "START_DATE_REQUIRED": {
+    "en": "Start date is required field.",
+    "ar": "يجب أن يكون مبلغ الكوبون قيمة رقمية."
+  },
+  "END_DATE_REQUIRED": {
+    "en": "End date is required field.",
+    "ar": "يجب أن يكون مبلغ الكوبون قيمة رقمية."
+  },
+  "UPDATE_QR_CODE": {
+    "en": "Qr code updated successfully.",
+    "ar": "يجب أن يكون مبلغ الكوبون قيمة رقمية."
+  },
+  "GET_QR_CODE": {
+    "en": "Qr code get successfully.",
+    "ar": "يجب أن يكون مبلغ الكوبون قيمة رقمية."
+  },
+  "REQUEST_REWARD_NEGATIVE_AFTER_DEDUCTION": {
+    "en": "Insufficient balance after reward deduction.",
+    "ar": "يجب أن يكون مبلغ الكوبون قيمة رقمية."
+  },
+  "INSUFFICIENT_REWARD_BALANCE": {
+    "en": "Not enough reward balance available.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "PAYMENT_REQUEST_DATE_NOT_FOUND": {
+    "en": "Payment request not found for the specified date range.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "DATE_REQUIRED": {
+    "en": "Please select start date and end date.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "DIFFERENCE_BETWEEN_STARTDATE_AND_ENDDATE": {
+    "en": "The difference between startDate and endDate is greater than 366 days.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "FILE_REQUIRED": {
+    "en": "The file was not uploaded. Please make sure to upload a valid file.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "NOT_SAVE_FILE": {
+    "en": "The file could not be saved.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "SAVE_FILE": {
+    "en": "The file has been successfully saved.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "NATIONALITY_ID_MOBILE_ALREADY_ASSOCIATED": {
+    "en": "Can't edit information because this mobile or nationality id is already associated to user. ",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "PAYMENT_REQUEST_PROCESSED": {
+    "en": "Payment request has been processed successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "INVALID_REFERRAL_TOKEN": {
+    "en": "Please enter a valid referral code.",
+    "al": ""
+  },
+  "SIGNUP_MOBILE_VERIFY_NEW": {
+    "en": "OTP sent successfully to your mobile number.",
+    "al": ""
+  },
+  "PHONE_VERIFIED": {
+    "en": "Mobile number verified successfully.",
+    "al": ""
+  },
+  "CHANGE_EMAIL_OTP": {
+    "en": "Please verify OTP sent to your email.",
+    "al": ""
+  },
+  "EMAIL_UPDATED": {
+    "en": "Email updated successfully.",
+    "al": ""
+  },
+  "MOBILE_UPDATED": {
+    "en": "Mobile number updated successfully.",
+    "al": ""
+  },
+  "PROFILE_UPDATED": {
+    "en": "Profile updated successfully.",
+    "al": ""
+  },
+  "BANNER_ADDED": {
+    "en": "Banner added successfully.",
+    "al": ""
+  },
+  "TITLE_EMPTY": {
+    "en": "Please enter title.",
+    "al": ""
+  },
+  "START_DATE_EMPTY": {
+    "en": "Please select start date.",
+    "al": ""
+  },
+  "END_DATE_EMPTY": {
+    "en": "Please select end date.",
+    "al": ""
+  },
+  "BANNER_UPDATED": {
+    "en": "Banner updated successfully.",
+    "al": ""
+  },
+  "PARTICIPANT_EMPTY": {
+    "en": "Please select atleast one partcipant.",
+    "al": ""
+  },
+  "GROUP_CREATED": {
+    "en": "Group created successfully.",
+    "al": ""
+  },
+  "BANNERS_NOT_FOND": {
+    "en": "Banner not found.",
+    "al": ""
+  },
+  "CATEGORY_NOT_EMPTY": {
+    "en": "Please provice category.",
+    "al": ""
+  },
+  "MONGO_OTP_ID_REQUIRED": {
+    "en": "Please provide mobile OTP id.",
+    "al": ""
+  },
+  "MOBILE_OTP_MONGO_ID_NOT_VALID": {
+    "en": "Mobile OTP id is not valid",
+    "al": ""
+  },
+  "MOBILE_EMPTY": {
+    "en": "Mobile field is required",
+    "al": ""
+  },
+  "MONEY_ADDED": {
+    "en": "Money added to your wallet successfully.",
+    "al": ""
+  },
+  "LOGS_CREATED": {
+    "en": "Logs created successfully.",
+    "al": ""
+  },
+  "LOCATION_UPDATED": {
+    "en": "Location updateded successfully.",
+    "al": ""
+  },
+  "MANUALLY_REGISTERED": {
+    "en": "You have registered manually.",
+    "al": ""
+  },
+  "SERIES_NOT_FOUND": {
+    "en": "Series not found.",
+    "al": ""
+  },
+  "MATCH_NOT_FOUND": {
+    "en": "Match not found.",
+    "al": ""
+  },
+  "MATCH_NOT_FOUND_OR_MATCH_HAS_BEEN_STARTED": {
+    "en": "Either match not found or match has been started",
+    "al": ""
+  },
+  "CATEGORY_NOT_FOUND": {
+    "en": "Category not found.",
+    "al": ""
+  },
+  "PLAYER_NOT_FOUND": {
+    "en": "Player not found.",
+    "al": ""
+  },
+  "CONTEST_CREATED": {
+    "en": "Contest created successfully.",
+    "al": ""
+  },
+  "CONTEST_CANCELLED_SUCCESSFULLY": {
+    "en": "Contest cancelled successfully.",
+    "al": ""
+  },
+  "CONTEST_ALREADY_CANCELLED": {
+    "en": "Contest already cancelled.",
+    "al": ""
+  },
+  "STATUS_UPDATED": {
+    "en": "Status updated successfully.",
+    "al": ""
+  },
+  "CONTEST_STATUS_UPDATED": {
+    "en": "Contest scheduled successfully.",
+    "al": ""
+  },
+  "SHORT_NAME_EXIST": {
+    "en": "Short name already exist.",
+    "al": ""
+  },
+  "SHORT_NAME_UPDATED": {
+    "en": "Short name updated successfully.",
+    "al": ""
+  },
+  "SHORT_NAME_REQUIRED": {
+    "en": "Short name required.",
+    "al": ""
+  },
+  "SERIES_STATUS_UPDATED": {
+    "en": "Series status updated successfully.",
+    "al": ""
+  },
+  "TEAM_UPDATED": {
+    "en": "Team updated successfully.",
+    "al": ""
+  },
+  "PLAYER_UPDATED": {
+    "en": "Player updated successfully.",
+    "al": ""
+  },
+  "PLAYER_DETAILS": {
+    "en": "Player details fetched successfully.",
+    "al": ""
+  },
+  "POINT_SYSTEM_UPDATED_SUCCESSFULLY": {
+    "en": "Point system updated successfully.",
+    "al": ""
+  },
+  "CONTEST_NOT_FOUND": {
+    "en": "Contest not found with given contest id.",
+    "al": ""
+  },
+  "CONTESTS_NOT_FOUND": {
+    "en": "Contest not found",
+    "al": ""
+  },
+  "REMINDER_SUCCESS": {
+    "en": "Reminder set successfully.",
+    "al": ""
+  },
+  "REMINDER_UNSET_SUCCESS": {
+    "en": "Reminder unset successfully.",
+    "al": ""
+  },
+  "REMINDER_ALREADY": {
+    "en": "You have already set reminder for the match.",
+    "al": ""
+  },
+  "MATCH_REMINDER_NOTIFICATION": {
+    "en": "Match reminder notification for the match is created.",
+    "al": ""
+  },
+  "UNSUFFICIENT_WALLET_BALANCE_TO_JOIN_CONTEST": {
+    "en": "Insufficient wallet balance, can not join contest.",
+    "al": ""
+  },
+  "CONTEST_ALREADY_JOINED": {
+    "en": "You have already joined this contests.",
+    "al": ""
+  },
+  "CONTEST_JOINED": {
+    "en": "Contest joined successfully.",
+    "al": ""
+  },
+  "TEAM_NOT_FOUND": {
+    "en": "Team not found.",
+    "al": ""
+  },
+  "CANT_JOIN_ABOVE_50_TEAM": {
+    "en": "You can not select this team as it reaches the limit.",
+    "al": ""
+  },
+  "CANT_JOIN_ABOVE_50_PLAYER": {
+    "en": "You can not select this player as it reaches the limit.",
+    "al": ""
+  },
+  "SPOT_FULL": {
+    "en": "You cant join this contest as no spot left.",
+    "al": ""
+  },
+  "SPOTS_REQUIRED": {
+    "en": "Spots are required to create contest.",
+    "al": ""
+  },
+  "MIN_SPOTS_2": {
+    "en": "Atleast 2 spots required to create contest.",
+    "al": ""
+  },
+  "REMINDER_TYPE": {
+    "en": "Reminder type is required.",
+    "al": ""
+  },
+  "PROFILE_PIC_REMOVED": {
+    "en": "Profile picture removed.",
+    "al": ""
+  },
+  "PARTICIPANTS_LESS_THAN_EQUAL_50": {
+    "en": "You can't select more than 50 participants in group.",
+    "al": ""
+  },
+  "NAME_LESS_THAN_EQUAL_25": {
+    "en": "Group name can be less than or equal to 25 characters.",
+    "al": ""
+  },
+  "DESC_LESS_THAN_EQUAL_150": {
+    "en": "Group description can be less than or equal to 150 characters.",
+    "al": ""
+  },
+  "NO_GROUP_FOUND": {
+    "en": "Group not found.",
+    "al": ""
+  },
+  "GROUP_NOT_DELETED": {
+    "en": "You are not authorized to delete the group.",
+    "al": ""
+  },
+  "GROUP_DELETED_SUCCESSFULLY": {
+    "en": "Group deleted successfully.",
+    "al": ""
+  },
+  "PARTICIPANTS_USER_NOT_FOUND": {
+    "en": "One of participants user not found.",
+    "al": ""
+  },
+  "CANT_ADD_OWNER": {
+    "en": "One of participants is owner of the group.",
+    "al": ""
+  },
+  "PARTICPANT_ADDED": {
+    "en": "Participants added successfully.",
+    "al": ""
+  },
+  "PARTICPANT_REMOVED": {
+    "en": "Participants removed successfully.",
+    "al": ""
+  },
+  "INVITE_USER_EMPTY": {
+    "en": "Invite user is empty.",
+    "al": ""
+  },
+  "INVITE_USER_NOT_FOUND": {
+    "en": "Invited user not found.",
+    "al": ""
+  },
+  "INVITED": {
+    "en": "User invited successfully.",
+    "al": ""
+  },
+  "PARTICIPANT_LIMIT_REACHED": {
+    "en": "Sorry, the group has reached its maximum capacity. You cannot join at this time.",
+    "al": ""
+  },
+  "GROUP_JOINED": {
+    "en": "Group joined successfully.",
+    "al": ""
+  },
+  "OWNER_CHANGED": {
+    "en": "Group owner changed successfully.",
+    "al": ""
+  },
+  "GROUP_LEAVE": {
+    "en": "Group leave successfully.",
+    "al": ""
+  },
+  "CONTEST_CODE": {
+    "en": "Contest code is required.",
+    "al": ""
+  },
+  "GROUP_OWNER_NOT_MATCH": {
+    "en": "You are not authorize as you are not in any group.",
+    "al": ""
+  },
+  "USER_CONTEST_TYPE": {
+    "en": "User contest type is required.",
+    "al": ""
+  },
+  "GROUP_ID_REQUIRED": {
+    "en": "Group id is required.",
+    "al": ""
+  },
+  "SCORE_CARD_NOT_FOUND": {
+    "en": "Scorecard is not available.",
+    "al": ""
+  },
+  "TYPE_IS_REQUIRED": {
+    "en": "Type is required.",
+    "al": ""
+  },
+  "PLEASE_UPLOAD_IMAGE": {
+    "en": "Please select image.",
+    "al": ""
+  },
+  "GROUP_IMAGE_SUCCESSFULLY_CHANGED": {
+    "en": "Group image successfully updated.",
+    "al": ""
+  },
+  "HOME_PLAYER_STAT_NOT_FOUND": {
+    "en": "Home team player stats not found.",
+    "al": ""
+  },
+  "AWAY_PLAYER_STAT_NOT_FOUND": {
+    "en": "Away team player stats not found.",
+    "al": ""
+  },
+  "EVENT_EMITTED": {
+    "en": "Event emitted successfully.",
+    "al": ""
+  },
+  "MATCH_STARTED_CANNOT_CREATE_CONTEST": {
+    "en": "Can not create contest due to match status is not upcoming.",
+    "al": ""
+  },
+  "CANT_CHANGE_PLAYER": {
+    "en": "You can't change player of this contest.",
+    "al": ""
+  },
+  "CANT_CHANGE_PLAYER_ADMIN_CONTEST": {
+    "en": "You can't change player of admin created contest.",
+    "al": ""
+  },
+  "CANT_CHANGE_PLAYER_NOT_OWNER": {
+    "en": "You can't change player of this contest as you are not owner.",
+    "al": ""
+  },
+  "PLAYER_CHANGED": {
+    "en": "Contest player changed successfully.",
+    "al": ""
+  },
+  "NOT_JOINEE": {
+    "en": "You can't change the player as you are not joined.",
+    "al": ""
+  },
+  "ALREADY_CHANGED": {
+    "en": "You can't change the player as you have already changed.",
+    "al": ""
+  },
+  "CANT_LEAVE_ADMIN_CONTEST": {
+    "en": "You can't leave admin created contest.",
+    "al": ""
+  },
+  "CONTEST_LEAVE": {
+    "en": "Contest Leave successfully.",
+    "al": ""
+  },
+  "DATA_EMPTY": {
+    "en": "Sorry! Data is empty.",
+    "al": ""
+  },
+  "CONTESTS_NOT_LIVE": {
+    "en": "Contest is not live right now.",
+    "al": ""
+  },
+  "PRESIGNED_URL_GENERATED": {
+    "en": "Pre signed URL generated successfully.",
+    "ar": "الوصف هو حقل مطلوب."
+  },
+  "CONTENT_TYPE": {
+    "en": "Content type is required field.",
+    "ar": "الوصف هو حقل مطلوب."
+  },
+  "LEARNING_CONTENT_ADDED": {
+    "en": "Learning content record added successfully.",
+    "ar": "الوصف هو حقل مطلوب."
+  },
+  "AD_CONTENT_ADDED": {
+    "en": "Ad content record added successfully.",
+    "ar": "الوصف هو حقل مطلوب."
+  },
+  "AD_CONTENT_UPDATED": {
+    "en": "Ad content record updated successfully.",
+    "ar": "الوصف هو حقل مطلوب."
+  },
+  "AD_CONTENT_DELETED": {
+    "en": "Ad content record deleted successfully.",
+    "ar": "الوصف هو حقل مطلوب."
+  },
+  "AD_CONTENT_NOT_FOUND": {
+    "en": "Ad content record not found.",
+    "ar": "الوصف هو حقل مطلوب."
+  },
+  "LEARNING_CONTENT_UPDATED": {
+    "en": "Learning content record updated successfully.",
+    "ar": "الوصف هو حقل مطلوب."
+  },
+  "AD_TITLE_REQUIRED": {
+    "en": "Ad title is a required field.",
+    "ar": "العنوان هو حقل مطلوب."
+  },
+  "AD_TYPE_REQUIRED": {
+    "en": "Ad type is a required field, specify either image or video only.",
+    "ar": "العنوان هو حقل مطلوب."
+  },
+  "AD_FILE_REQUIRED": {
+    "en": "Ad file is required.",
+    "ar": "العنوان هو حقل مطلوب."
+  },
+  "AD_SAME_TIME_SLOT_ERROR": {
+    "en": "The time slot overlaps with existing slots.",
+    "ar": "العنوان هو حقل مطلوب."
+  },
+  "DOCUMENT_BACK_REQUIRED": {
+    "en": "Please provide back image of document.",
+    "ar": "العنوان هو حقل مطلوب."
+  },
+  "ALREADY_APPLIED": {
+    "en": "You have already applied for the verification, please wait for admin approval.",
+    "ar": "العنوان هو حقل مطلوب."
+  },
+  "VERIFICATION_APPLIED": {
+    "en": "You have successfully applied for verification.",
+    "ar": "العنوان هو حقل مطلوب."
+  },
+  "DOC_TYPE_REQUIRED": {
+    "en": "Please provide type of document.",
+    "ar": "العنوان هو حقل مطلوب."
+  },
+  "DOC_FRONT_REQUIRED": {
+    "en": "Please provide front image of document.",
+    "ar": "العنوان هو حقل مطلوب."
+  },
+  "KYC_VERIFIED": {
+    "en": "KYC verified successfully.",
+    "ar": "العنوان هو حقل مطلوب."
+  },
+  "KYC_REJECTED": {
+    "en": "KYC rejected successfully.",
+    "ar": "العنوان هو حقل مطلوب."
+  },
+  "KYC_NOT_VERIFIED": {
+    "en": "Your KYC is not done yet. Please do your KYC first.",
+    "ar": "العنوان هو حقل مطلوب."
+  },
+  "YOU_ARE_OWNER": {
+    "en": "You are owner of the group.",
+    "ar": "العنوان هو حقل مطلوب."
+  },
+  "GROUP_UPDATED": {
+    "en": "Group updated successfully.",
+    "ar": "العنوان هو حقل مطلوب."
+  }
+  
+}
