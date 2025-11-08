@@ -69,12 +69,6 @@ const io = new socketIoServer(server, {
 
 mongoDb.initialize();
 
-AWS.config.update({
-  accessKeyId: "AKIAQLSIVLYX2FRBRWOZ",
-  secretAccessKey: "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",
-  region: "af-south-1",
-});
-
 app.use(cors(corsOption));
 app.use(morgan("dev"));
 app.use(express.json());
