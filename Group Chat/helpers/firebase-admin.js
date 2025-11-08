@@ -1,15 +1,15 @@
 let path = require('path')
 let admin = require('firebase-admin')
-let serviceAccount = require(path.resolve(
-  __dirname,
-  '..',
-  'configs',
-  'firebase-admin-sdk'
-))
+// let serviceAccount = require(path.resolve(
+//   __dirname,
+//   '..',
+//   'configs',
+//   'firebase-admin-sdk'
+// ))
 
-admin.initializeApp({
-  credential: admin.credential.cert(serviceAccount)
-})
+// admin.initializeApp({
+//   credential: admin.credential.cert(serviceAccount)
+// })
 const sendNotifications = async messages => {
   if (messages.length) {
     try {
