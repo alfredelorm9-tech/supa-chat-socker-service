@@ -1,4 +1,4 @@
-const Eureka = require('eureka-js-client').Eureka;
+const Eureka = require("eureka-js-client").Eureka;
 const express = require("express");
 const http = require("http");
 var cors = require("cors");
@@ -13,12 +13,12 @@ const { initializeDatabase } = require("./models/index");
 const { dbService } = require("./services/database.service");
 const { riderDbService } = require("./services/rider-database.service");
 const mongoDb = require("./Group Chat/models/index");
-const sleep = (ms) => new Promise(resolve => setTimeout(resolve, ms));
-const { loadSecrets } = require('./config/loadSecrets')
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+const { loadSecrets } = require("./config/loadSecrets");
 
 // import { startProfiling } from './helpers/profiler.js';
-const { startProfiling } = require('./helpers/profiler')
-const dotenv = require('dotenv');
+const { startProfiling } = require("./helpers/profiler");
+const dotenv = require("dotenv");
 dotenv.config({ path: `./config/${process.env.NODE_ENV}.env` });
 
 startProfiling();
@@ -28,15 +28,15 @@ const env = process.env.NODE_ENV || "dev";
 // Initialize database before starting the server
 async function initializeApp() {
   try {
-    console.log('Initializing database connections...');
+    console.log("Initializing database connections...");
     await initializeDatabase();
 
-    console.log('Initializing rider database connections...');
+    console.log("Initializing rider database connections...");
     await riderDbService.initialize();
 
-    console.log('All database connections initialized successfully');
+    console.log("All database connections initialized successfully");
   } catch (error) {
-    console.error('Failed to initialize database:', error);
+    console.error("Failed to initialize database:", error);
     process.exit(1);
   }
 }
@@ -68,6 +68,12 @@ const io = new socketIoServer(server, {
 });
 
 mongoDb.initialize();
+
+AWS.config.update({
+  accessKeyId: "AKIAQLSIVLYX2FRBRWOZ",
+  secretAccessKey: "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",
+  region: "af-south-1",
+});
 
 app.use(cors(corsOption));
 app.use(morgan("dev"));
@@ -122,22 +128,23 @@ app.post("/supa-pay/payment/callback", async (req, res) => {
   var authToken = req.headers["username"];
   let response;
   if (authToken === "supa@gmail.com") {
-    const { requestid, responseCode, responseMessage, txnId, amount } = req.body;
-    let postJson = {}
-    if (responseCode === '01') {
+    const { requestid, responseCode, responseMessage, txnId, amount } =
+      req.body;
+    let postJson = {};
+    if (responseCode === "01") {
       postJson = {
-        "message": responseMessage,
-        "data": null,
-        "status": "200",
-        "httpStatus": "OK"
-      }
+        message: responseMessage,
+        data: null,
+        status: "200",
+        httpStatus: "OK",
+      };
     } else {
       postJson = {
-        "message": responseMessage,
-        "data": null,
-        "status": "101",
-        "httpStatus": "OK"
-      }
+        message: responseMessage,
+        data: null,
+        status: "101",
+        httpStatus: "OK",
+      };
     }
     io.emit(`event-payment-call-back-${txnId}`, postJson);
     response = {
@@ -154,11 +161,6 @@ app.post("/supa-pay/payment/callback", async (req, res) => {
   }
   return res.json(response);
 });
-
-
-
-
-
 
 app.post("/api/new-live-viewer", async (req, res) => {
   var authToken = req.headers["username"];
@@ -280,7 +282,7 @@ io.use(async (socket, next) => {
   if (!token) return next(new Error("Auth Token Required"));
 
   try {
-    const condition = '_uuid = ?';
+    const condition = "_uuid = ?";
     const conditionParams = [token];
     const sql = `SELECT record_id, _uuid FROM users WHERE ${condition}`;
     console.log("Executing SQL:", sql, "with params:", conditionParams);
@@ -313,7 +315,7 @@ io.use(async (socket, next) => {
 });
 
 io.on("connection", function (socket) {
-  console.log("Connection")
+  console.log("Connection");
   // if (process.env.DBHostNameMysql) {
   console.log("Connect => ", socket?.user_id);
   // }
@@ -323,8 +325,15 @@ io.on("connection", function (socket) {
   }
 
   // Only proceed if user_id is valid
-  if (!socket?.user_id || socket.user_id === undefined || socket.user_id === null) {
-    console.warn("Socket connection rejected: Invalid user_id", socket?.user_id);
+  if (
+    !socket?.user_id ||
+    socket.user_id === undefined ||
+    socket.user_id === null
+  ) {
+    console.warn(
+      "Socket connection rejected: Invalid user_id",
+      socket?.user_id
+    );
     socket.disconnect();
     return;
   }
@@ -741,7 +750,8 @@ const handleEventLeaveLiveSession = async (data, callback) => {
 };
 
 const batchVideoProcessHandler = async (event) => {
-  for (let i = 0; i < event?.length; i++) { // 10 Jobs
+  for (let i = 0; i < event?.length; i++) {
+    // 10 Jobs
     try {
       await videoProcessHandler(event[i]);
       await sleep(5000); // 500ms delay to avoid rate limits
@@ -749,11 +759,11 @@ const batchVideoProcessHandler = async (event) => {
       console.error(`Error submitting job ${i + 1}:`, error);
     }
   }
-}
+};
 
 const videoProcessHandler = async (event) => {
-  let folderNameForTransferJob = '';
-  let assetIdForTransferJob = '';
+  let folderNameForTransferJob = "";
+  let assetIdForTransferJob = "";
   const assetID = uuid.v4();
   const sourceS3Bucket = "supa-dev-bucket";
   const sourceS3Key = event.fileName;
@@ -771,12 +781,15 @@ const videoProcessHandler = async (event) => {
 
   const jobMetadata = { assetID };
 
-  let S3KeyMP4 = "";
   let S3KeyThumbnails = "";
   let S3KeyHLS = "";
   try {
-    const jobSettings = JSON.parse(
-      fs.readFileSync("./configs/videoProcessJob.json", "utf8")
+    // const jobSettings = JSON.parse(
+    //   fs.readFileSync("./configs/videoProcessJob.json", "utf8")
+    // );
+
+    const jobTemplate = JSON.parse(
+      fs.readFileSync("./configs/aws-mediaconvert-template-video-converter.json", "utf8")
     );
 
     const mcClient = new AWS.MediaConvert({ region });
@@ -788,20 +801,30 @@ const videoProcessHandler = async (event) => {
       sslEnabled: false,
     });
 
+    // Extract Settings from the template
+    const jobSettings = jobTemplate.Settings;
+
     jobSettings.Inputs[0].FileInput = sourceS3;
 
-    S3KeyHLS = `assets/${assetID}/HLS/${sourceS3Basename}`;
-    jobSettings.OutputGroups[0].OutputGroupSettings.HlsGroupSettings.Destination = `${destinationS3}/${S3KeyHLS}`;
+    // CMAF H264 (primary adaptive streaming output)
+    S3KeyHLS = `assets/${assetID}/videos/h264/${sourceS3Basename}`;
+    jobSettings.OutputGroups[0].OutputGroupSettings.CmafGroupSettings.Destination = `${destinationS3}/${S3KeyHLS}`;
 
-    S3KeyMP4 = `assets/${assetID}/MP4/${sourceS3Basename}`;
-    jobSettings.OutputGroups[1].OutputGroupSettings.FileGroupSettings.Destination = `${destinationS3}/${S3KeyMP4}`;
+    // CMAF H265 (secondary adaptive streaming output)
+    const S3KeyH265 = `assets/${assetID}/videos/h265/${sourceS3Basename}`;
+    jobSettings.OutputGroups[1].OutputGroupSettings.CmafGroupSettings.Destination = `${destinationS3}/${S3KeyH265}`;
 
-    const S3KeyWatermark = `assets/${assetID}/MP3/${sourceS3Basename}`;
-    jobSettings.OutputGroups[2].OutputGroupSettings.FileGroupSettings.Destination = `${destinationS3}/${S3KeyWatermark}`;
+    // CMAF AV1 (tertiary adaptive streaming output)
+    const S3KeyAV1 = `assets/${assetID}/videos/av1/${sourceS3Basename}`;
+    jobSettings.OutputGroups[2].OutputGroupSettings.CmafGroupSettings.Destination = `${destinationS3}/${S3KeyAV1}`;
 
-    S3KeyThumbnails = `assets/${assetID}/Thumbnails/${sourceS3Basename}`;
+    // Thumbnails
+    S3KeyThumbnails = `assets/${assetID}/thumbnails/${sourceS3Basename}`;
     jobSettings.OutputGroups[3].OutputGroupSettings.FileGroupSettings.Destination = `${destinationS3}/${S3KeyThumbnails}`;
 
+    // Audio (MP3)
+    const S3KeyAudio = `assets/${assetID}/audio/${sourceS3Basename}`;
+    jobSettings.OutputGroups[4].OutputGroupSettings.FileGroupSettings.Destination = `${destinationS3}/${S3KeyAudio}`;
 
     const job = await client
       .createJob({
@@ -819,15 +842,19 @@ const videoProcessHandler = async (event) => {
     statusCode = 500;
     throw error;
   } finally {
+    // CMAF outputs with different resolutions (240p, 360p, 480p)
     const fileNames = [
-      `https://d2up68x544gew2.cloudfront.net/content/${S3KeyMP4}_Shorts_512.mp4`,
-      `https://d2up68x544gew2.cloudfront.net/content/${S3KeyMP4}_Shorts_800.mp4`,
-      `https://d2up68x544gew2.cloudfront.net/content/${S3KeyMP4}_Shorts_2000.mp4`,
-      `https://d2up68x544gew2.cloudfront.net/content/${S3KeyMP4}_Shorts_4000.mp4`,
+      `https://d2up68x544gew2.cloudfront.net/content/${S3KeyHLS}_240.cmfv`,
+      `https://d2up68x544gew2.cloudfront.net/content/${S3KeyHLS}_360.cmfv`,
+      `https://d2up68x544gew2.cloudfront.net/content/${S3KeyHLS}_480.cmfv`,
     ];
+    
+    // CMAF manifest for adaptive streaming
     const u8Key = `https://d2up68x544gew2.cloudfront.net/content/${S3KeyHLS}.m3u8`;
-    // const u8Key = `https://d2up68x544gew2.cloudfront.net/content/${S3KeyHLS}576p/576p.m3u8`;
-    const thumbnailUrl = `https://d2up68x544gew2.cloudfront.net/content/${S3KeyThumbnails}_thumbs.0000000.jpeg`;
+    
+    // Thumbnail with new naming convention
+    const thumbnailUrl = `https://d2up68x544gew2.cloudfront.net/content/${S3KeyThumbnails}_thumb.0000001.jpg`;
+    
     let data = {
       fileNames,
       u8Key,
@@ -836,28 +863,34 @@ const videoProcessHandler = async (event) => {
     };
     eventProcessReel(data);
     if (folderNameForTransferJob && assetIdForTransferJob) {
-      console.log("Transfering Converted Job Into Remote Server")
-      eventTransferConvertedJob({ folderName: folderNameForTransferJob, assetId: assetIdForTransferJob });
+      console.log("Transfering Converted Job Into Remote Server");
+      eventTransferConvertedJob({
+        folderName: folderNameForTransferJob,
+        assetId: assetIdForTransferJob,
+      });
     }
   }
 };
 
 const emitUnreadMessageCount = async (userId) => {
   try {
-    console.log("emitUnreadMessageCount", userId)
+    console.log("emitUnreadMessageCount", userId);
 
     // Check if userId is valid
     if (!userId || userId === undefined || userId === null) {
-      console.warn('emitUnreadMessageCount called with invalid userId:', userId);
+      console.warn(
+        "emitUnreadMessageCount called with invalid userId:",
+        userId
+      );
       return;
     }
 
     // You should implement getUnreadMessageCount in your message service
     const count = await message.getUnreadMessageCount({ userId });
-    console.log("Count : ", count)
+    console.log("Count : ", count);
     if (sockets[userId]) {
       for (let index in sockets[userId]) {
-        console.log("Index", index)
+        console.log("Index", index);
         sockets[userId][index].emit("unreadMessageCount", { count });
       }
     }
@@ -914,7 +947,6 @@ const thumbnailProcessHandler = async (event) => {
         Settings: jobSettings,
       })
       .promise();
-
   } catch (error) {
     console.error("Exception:", error);
     statusCode = 500;
@@ -931,38 +963,41 @@ const thumbnailProcessHandler = async (event) => {
 };
 
 // Initialize database and start server
-initializeApp().then(() => {
-  server.listen(PORT, async () => {
-    console.log("Server is running at PORT", PORT);
+initializeApp()
+  .then(() => {
+    server.listen(PORT, async () => {
+      console.log("Server is running at PORT", PORT);
+    });
+  })
+  .catch((error) => {
+    console.error("Failed to start server:", error);
+    process.exit(1);
   });
-}).catch((error) => {
-  console.error('Failed to start server:', error);
-  process.exit(1);
-});
 
 // Read environment variables (set CodeBuild and ECS Task Definition)
-const eurekaServerUrl = process.env.EUREKA_SERVER_URL || 'http://localhost:8761/eureka/apps';
+const eurekaServerUrl =
+  process.env.EUREKA_SERVER_URL || "http://localhost:8761/eureka/apps";
 console.log(`EUREKA_SERVER_URL: ${eurekaServerUrl}`);
 // ========================
 // Function to get public IP
 async function getPublicIP() {
   try {
-    const response = await axios.get('https://api.ipify.org?format=json');
-    if (env && env === 'dev') {
+    const response = await axios.get("https://api.ipify.org?format=json");
+    if (env && env === "dev") {
       return "localhost";
     } else {
       return response.data.ip;
     }
   } catch (err) {
-    console.error('Failed to get public IP:', err);
-    return '127.0.0.1';
+    console.error("Failed to get public IP:", err);
+    return "127.0.0.1";
   }
 }
 let eurekaClient;
 (async () => {
   const publicIP = await getPublicIP();
   const port = parseInt(process.env.PORT || 6001);
-  const serviceName = 'chat-socket-service';
+  const serviceName = "chat-socket-service";
 
   process.env.EUREKA_INSTANCE_IP = publicIP;
   console.log(`EUREKA_INSTANCE_IP: ${publicIP}`);
@@ -976,13 +1011,13 @@ let eurekaClient;
       statusPageUrl: `http://${publicIP}:${port}/hello`,
       port: {
         $: port,
-        '@enabled': true,
+        "@enabled": true,
       },
       vipAddress: serviceName,
       preferIpAddress: true,
       dataCenterInfo: {
-        '@class': 'com.netflix.appinfo.InstanceInfo$DefaultDataCenterInfo',
-        name: 'MyOwn',
+        "@class": "com.netflix.appinfo.InstanceInfo$DefaultDataCenterInfo",
+        name: "MyOwn",
       },
     },
     eureka: {
@@ -997,39 +1032,38 @@ let eurekaClient;
   // Start Eureka client
   eurekaClient.start((error) => {
     if (error) {
-      console.error('Error starting the Eureka Client', error);
+      console.error("Error starting the Eureka Client", error);
     } else {
-      console.log('Eureka Client registered successfully!');
+      console.log("Eureka Client registered successfully!");
     }
   });
 })();
 
 // Graceful Shutdown
 const shutdown = () => {
-  console.log('Shutting down... Deregistering from Eureka.');
+  console.log("Shutting down... Deregistering from Eureka.");
   eurekaClient?.stop((error) => {
     if (error) {
-      console.error('Error deregistering from Eureka:', error);
+      console.error("Error deregistering from Eureka:", error);
     } else {
-      console.log('Deregistered from Eureka successfully.');
+      console.log("Deregistered from Eureka successfully.");
     }
     server.close(() => {
-      console.log('Server closed.');
+      console.log("Server closed.");
       process.exit(0);
     });
   });
 };
 
 // Handle signals
-process.on('SIGINT', shutdown);   // Ctrl+C
-process.on('SIGTERM', shutdown);  // kill command or Kubernetes
+process.on("SIGINT", shutdown); // Ctrl+C
+process.on("SIGTERM", shutdown); // kill command or Kubernetes
 
 // Optional: Handle uncaught exceptions
-process.on('uncaughtException', (err) => {
-  console.error('Uncaught Exception:', err);
+process.on("uncaughtException", (err) => {
+  console.error("Uncaught Exception:", err);
   shutdown();
 });
-
 
 app.use(function (req, res) {
   res.status(404).json({

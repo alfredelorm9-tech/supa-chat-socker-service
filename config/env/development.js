@@ -8,7 +8,7 @@ module.exports = {
     host: "localhost",
     user: "root",
     password: "root",
-    database: "supa-user-yello",
+    database: "supa-user",
   },
   riderDb: {
     host: "localhost",
